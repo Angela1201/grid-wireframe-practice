@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: grey;
+}
+
+header,
+footer {
+  background: purple;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+
+.column{
+  flex: 3; 
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: green;
+}
+
+column {
+  background: red;
+  color: white;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+aside {
+  flex: 1;
+  background: blue;
+  color: white;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+
+footer {
+  margin-top: 20px;
+}

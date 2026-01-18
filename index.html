@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Wireframe Practice</title>
+
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<style>
+    body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: grey;
+}
+
+header,
+footer {
+  background: purple;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+
+.column{
+  flex: 3; 
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: green;
+}
+
+column {
+  background: red;
+  color: white;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+aside {
+  flex: 1;
+  background: blue;
+  color: white;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+
+footer {
+  margin-top: 20px;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    padding: 0;
+}
+
+
+ul,
+ol {
+    list-style: none;
+}
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Set a consistent base font size and line-height */
+html {
+    font-size: 100%; /* 16px as default, adjust as needed */
+    line-height: 1.5;
+    -webkit-text-size-adjust: 100%; /* Prevent text resizing on mobile */
+    scroll-behavior: smooth; /* Smooth scrolling */
+}
+
+/* Ensure consistent appearance of media elements */
+img,
+picture,
+video,
+canvas {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Reset form elements for consistency */
+input,
+button,
+textarea,
+select {
+    font: inherit; /* Inherit font styles from body */
+    border: none;
+    background: none;
+    outline: none;
+}
+
+/* Remove default button styling and ensure pointer cursor */
+button {
+    cursor: pointer;
+}
+
+/* Set a consistent default for body */
+body {
+    min-height: 100vh;
+    text-rendering: optimizeSpeed; /* Enhance text rendering for better performance */
+    line-height: 1.5;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Ensure consistent focus styles for accessibility */
+:focus-visible {
+    outline: 2px dashed #000; /* Customize to suit your design */
+}
+
+/* Remove all animations and transitions for users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none;
+        transition: none;
+    }
+}
+/* Mobile layout */
+@media (max-width: 600px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .articles {
+    flex-direction: column;
+  }
+
+  aside {
+    order: -1; /* optional: moves aside above articles */
+  }
+}
+
+</style>
+<body>
+
+<body>
+  <header>Header</header>
+
+  <main class="container">
+    <section class="articles">
+      <article>Column 1</article>
+      <article>Column 2</article>
+      <article>Column 3</article>
+    </section>
+
+    <aside>Aside</aside>
+  </main>
+
+  <footer>Footer</footer>
+</body>
+</head>
+</html>
